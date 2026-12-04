@@ -1,0 +1,7 @@
+{
+  "name": "scene-flat-lab",
+  "version": "1.2.2",
+  "license": "SGI-B-2.0",
+  "private": true,
+  "main": "index.js"
+}
